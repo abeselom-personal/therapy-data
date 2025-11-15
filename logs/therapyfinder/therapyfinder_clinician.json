@@ -1,0 +1,156 @@
+[
+    {
+        "id": "298127",
+        "type": "clinicians",
+        "links": {
+            "self": "https://therapyfinder.com/api/clinicians/298127"
+        },
+        "attributes": {
+            "slug": "stan-tatkin-psyd-lmft-couple-therapist-agoura-hills-ca",
+            "firstName": "Stan",
+            "lastName": "Tatkin",
+            "npiNumber": "1568998342",
+            "isPrelicensed": false,
+            "suffix": "PsyD, LMFT",
+            "middleName": null,
+            "globalProfessionName": "Behavioral health therapy",
+            "isVerified": false,
+            "listingScore": "0.7446013216137",
+            "monarchListingEnabled": true,
+            "seoTestgroup": "BB",
+            "seoIndexEnabled": false,
+            "fees": [
+                {
+                    "name": "All Sessions (weekdays)",
+                    "max_fee": null,
+                    "min_fee": "600"
+                },
+                {
+                    "name": "All Sessions (weekends/holidays)",
+                    "max_fee": null,
+                    "min_fee": "700"
+                }
+            ],
+            "displayName": "Stan Tatkin, PsyD, LMFT",
+            "profileImgUrl": "https://d2c3hp2382bqvj.cloudfront.net/uploads/clinician/profile_img_file/298127/open-uri20241003-43603-oarkzf",
+            "profileImgThumbUrl": "https://d2c3hp2382bqvj.cloudfront.net/uploads/clinician/profile_img_file/298127/thumb_open-uri20241003-43603-oarkzf",
+            "profileImgThumbWebpUrl": "https://d2c3hp2382bqvj.cloudfront.net/uploads/clinician/profile_img_file/298127/thumb_webp_open-uri20241003-43603-oarkzf.webp",
+            "telehealthIndicator": true,
+            "onlinePaymentsIndicator": true,
+            "acceptInsuranceIndicator": false,
+            "acceptNewClientsIndicator": true,
+            "acceptOnlineAppointmentsIndicator": true,
+            "disasterReliefAvailabilityIndicator": false,
+            "disasterReliefModifiedFeesIndicator": false,
+            "bio": "IMPORTANT: DO NOT USE MONARCH FOR SCHEDULING OR MESSAGING ME. PLEASE INSTEAD GO TO https://stan-tatkin.clientsecure.me/client_portal/schedule\n\nThis referral site is NOT working properly!\n\nDr. Stan Tatkin, PsyD, MFT is a teacher, clinician, researcher, and developer of the Psychobiological Approach to Couples Therapy® (PACT).\n\nBeloved by colleagues and clients alike, Stan is an expert on human behavior and couple relationships. He speaks and teaches around the world on secure-functioning relationships – how to understand them, create them, and support them.\n\nStan has written dozens of academic articles and six bestselling books – now translated into Spanish, Chinese, Turkish, and Romanian. \n\nMore than 1.1 million people have tuned in to Stan’s TEDx talk.\n\nFor more information, visit https://thepactinstitute.com",
+            "title": "Couple Therapist",
+            "facebookUrl": "https://facebook.com/drstantatkin",
+            "twitterUrl": "https://twitter.com/drstantatkin",
+            "instagramUrl": "https://instagram.com/drstantatkin",
+            "yelpUrl": null,
+            "youtubeUrl": null,
+            "linkedinUrl": "https://linkedin.com/in/drstantatkin",
+            "globalPractitionerId": "7f5af4a0-9ddd-42d5-a761-5b974a8f5bbf",
+            "availabilityOnNightsIndicator": true,
+            "availabilityOnWeekendsIndicator": true,
+            "ageGroups": [
+                {
+                    "name": "Young Adults (18-24)"
+                },
+                {
+                    "name": "Adults (24+)"
+                },
+                {
+                    "name": "Elders (65+)"
+                }
+            ],
+            "communities": [],
+            "faiths": [
+                {
+                    "name": "Multi-Faith"
+                }
+            ],
+            "gender": [
+                {
+                    "name": "Male"
+                }
+            ],
+            "introVideoUrl": null,
+            "languages": [
+                {
+                    "name": "English"
+                }
+            ],
+            "pronouns": [
+                {
+                    "name": "He/Him/His"
+                }
+            ],
+            "raceEthnicities": [],
+            "treatmentTypes": [],
+            "clinicalEducations": [],
+            "certifications": [],
+            "professionalAffiliations": [],
+            "freeConsultationsIndicator": true,
+            "inPersonAppointmentsIndicator": true,
+            "showContactCta": true,
+            "allSpecialties": [
+                {
+                    "name": "Couples"
+                }
+            ],
+            "allServices": [
+                {
+                    "name": "PACT -- Psychobiological Approach to Couple Therapy"
+                }
+            ],
+            "allInsuranceCarriers": []
+        },
+        "relationships": {
+            "practice": {
+                "data": {
+                    "type": "practices",
+                    "id": "224830"
+                }
+            },
+            "clinicianProfessionalLicenses": {
+                "data": [
+                    {
+                        "type": "clinicianProfessionalLicenses",
+                        "id": "117618"
+                    }
+                ]
+            },
+            "availabilities": {
+                "data": [
+                    {
+                        "type": "clinicianAvailabilities",
+                        "id": "322772668"
+                    },
+                    {
+                        "type": "clinicianAvailabilities",
+                        "id": "322772669"
+                    }
+                ]
+            },
+            "specialties": {
+                "data": []
+            },
+            "insuranceCarriers": {
+                "data": []
+            },
+            "offices": {
+                "data": [
+                    {
+                        "type": "offices",
+                        "id": "22908907"
+                    },
+                    {
+                        "type": "offices",
+                        "id": "23922150"
+                    }
+                ]
+            }
+        }
+    }
+]

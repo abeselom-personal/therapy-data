@@ -1,3 +1,4 @@
-aiohttp
 pymongo
 python-dotenv
+aiohttp
+requests

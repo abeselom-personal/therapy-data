@@ -1,0 +1,19 @@
+services:
+  mongodb:
+    image: mongo:6
+    environment:
+      MONGO_INITDB_DATABASE: providers_db
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+    command: ["--bind_ip_all"]  # remove --auth
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  mongodb_data:

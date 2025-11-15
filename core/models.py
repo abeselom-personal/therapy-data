@@ -1,10 +1,71 @@
-# core/models.py
 from dataclasses import asdict, dataclass, field
 from typing import List, Optional
 
 
 @dataclass
+class Address:
+    address_purpose: str = ""
+    address_type: str = ""
+    address_1: str = ""
+    address_2: str = ""
+    city: str = ""
+    state: str = ""
+    postal_code: str = ""
+    country_code: str = ""
+    country_name: str = ""
+    telephone_number: str = ""
+
+
+@dataclass
+class Taxonomy:
+    code: str = ""
+    taxonomy_group: str = ""
+    desc: str = ""
+    state: str = ""
+    license: str = ""
+    primary: bool = False
+
+
+@dataclass
+class Identifier:
+    code: str = ""
+    desc: str = ""
+    issuer: Optional[str] = None
+    identifier: str = ""
+    state: str = ""
+
+
+@dataclass
+class Endpoint:
+    endpoint_type: str = ""
+    endpoint_type_description: str = ""
+    endpoint: str = ""
+    affiliation: str = ""
+    use: str = ""
+    use_description: str = ""
+    content_type_description: str = ""
+    country_code: str = ""
+    country_name: str = ""
+    address_type: str = ""
+    address_1: str = ""
+    address_2: str = ""
+    city: str = ""
+    state: str = ""
+    postal_code: str = ""
+
+
+@dataclass
 class Provider:
+    id: str = ""
+    sr_no: Optional[int] = None
+    name: str = ""
+    url: str = ""
+    first_name: str = ""
+    last_name: str = ""
+    middle_name: str = ""
+    name_prefix: str = ""
+    name_suffix: str = ""
+    credential: str = ""
     profession: str = ""
     clinic_name: str = ""
     bio: str = ""
@@ -41,6 +102,18 @@ class Provider:
     connect_website: str = ""
     main_specialties: List[str] = field(default_factory=list)
     accepted_ips: List[str] = field(default_factory=list)
+    city: str = ""
+    state: str = ""
+    npi_number: str = ""
+    sole_proprietor: str = ""
+    enumeration_date: str = ""
+    last_updated: str = ""
+    certification_date: str = ""
+    status: str = ""
+    addresses: List[Address] = field(default_factory=list)
+    taxonomies: List[Taxonomy] = field(default_factory=list)
+    identifiers: List[Identifier] = field(default_factory=list)
+    endpoints: List[Endpoint] = field(default_factory=list)
 
     def to_json(self):
         return asdict(self)
